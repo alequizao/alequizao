@@ -52,6 +52,26 @@ https://github.com/alequizao/zapzap · [manual](https://github.com/alequizao/zap
 
 ---
 
+### 🔎 Garimpo Maceió — alertas de anúncios da OLX  
+https://alequizao.com/olx/ · [código](https://github.com/alequizao/garimpo-maceio)  
+- **Busca anúncios da OLX em Maceió/AL** em todas as páginas e guarda o **histórico de preços**: cards mostram quando baixou ou subiu, com o preço antigo riscado  
+- **Alertas** por termo, categoria e faixa de preço (a cada 1, 5 minutos ou mais) com aviso por **e-mail com foto** e WhatsApp, **favoritos conferidos a cada 5 min** e galeria com todas as fotos  
+- A coleta roda em **PCs Windows** com um `server.exe` em Go que puxa a fila do servidor — PHP 8.3, MySQL, JavaScript puro e PWA (código aberto, MIT)  
+
+[![Garimpo Maceió — alertas de anúncios da OLX em Maceió com histórico de preços, desenvolvido por Alex Junior (alequizao)](img/olx.png)](https://github.com/alequizao/garimpo-maceio)
+
+---
+
+### 🎧 Música Alequizão — player de música PWA + APK  
+https://alequizao.com/youtube/ · [código](https://github.com/alequizao/musica-alequizao)  
+- Player em português no estilo YouTube Music: **busca, toca sem anúncios**, modo **vídeo sincronizado**, playlists, fila e **reprodução com a tela bloqueada**  
+- **Baixa para ouvir offline** no celular; o áudio vem do **Servidor Alequizão** (`server.exe` em Go no PC de casa) ou é extraído no próprio **APK Android**  
+- API em Python (yt-dlp) atrás do Apache, PWA em JavaScript puro e app Android nativo (código aberto, MIT)  
+
+[![Música Alequizão — player de música com vídeo sincronizado, offline e tela bloqueada, desenvolvido por Alex Junior (alequizao)](img/musica.png)](https://github.com/alequizao/musica-alequizao)
+
+---
+
 ### 🛰️ Traccar Alequizão — Traccar 6.16.0 personalizado, em produção no Monitoramento.top  
 https://monitoramento.top · [código](https://github.com/alequizao/traccar-alequizao)  
 - O **Traccar oficial e completo** (servidor e web 6.16.0) com uma camada enxuta de personalizações, pronta para acompanhar cada versão nova sem perder nada  
@@ -453,6 +473,8 @@ modelagem do banco, backend, interface e publicação em produção.
 |---|---|---|
 | [ALEQUIZÃO MULT360](https://github.com/alequizao/alequizao-mult360) | Plataforma de atendimento WhatsApp multiusuário (CRM): filas, chatbot, respostas automáticas sem fila, campanhas, Kanban, chat interno, IA e API — código aberto | Node.js · TypeScript · React · PostgreSQL · Redis · Baileys · PWA |
 | [ZapZap](https://github.com/alequizao/zapzap) | Painel de WhatsApp para o celular: várias conexões, atendimento em filas com SLA, automações, chatbot, campanhas, relatórios, usuários e permissões (PHP, MySQL, PWA) |
+| [Garimpo Maceió](https://github.com/alequizao/garimpo-maceio) | Alertas de anúncios da OLX em Maceió com histórico de preços, favoritos e coleta por PCs Windows | PHP · MySQL · Go · PWA |
+| [Música Alequizão](https://github.com/alequizao/musica-alequizao) | Player de música com vídeo sincronizado, offline e tela bloqueada | Python · yt-dlp · Go · Android · PWA |
 | [Lembretes](https://github.com/alequizao/lembretes-alequizao) | Lembretes automáticos por WhatsApp, Direct e e-mail: repetição, anexos, variáveis e **alerta automático de chuva** com cartão da previsão gerado na hora | PHP · MySQL · Evolution API · Meta Graph API · SMTP · GD · PWA |
 | [Agenda Social](https://github.com/alequizao/agenda-social-instagram) | Publicação automática no Instagram (feed, carrossel, story, reel) com curadoria de notícias por RSS, arte por IA e Direct automatizado | PHP · MySQL · Meta Graph API · OpenAI |
 | [Walkie Talkie](https://github.com/alequizao/walkie-talkie) | Comunicação por voz em tempo real no navegador (push-to-talk), com canais, Web Push e app Android | PHP · MySQL · WebRTC · VAPID |
