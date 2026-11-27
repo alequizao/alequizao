@@ -42,6 +42,16 @@ Além disso, sou criador do projeto **“Te Vi no Buzão” (@tevinobuzao)**, qu
 
 🔗 https://alequizao.com  
 
+### 🖱️ ACESSO REMOTO GRÁTIS — um mouse para vários PCs, controle remoto e arquivos entre PCs  
+https://github.com/alequizao/ACESSO-REMOTO-GRATIS · [manual](https://alequizao.com/remoto/manual/) · download grátis: https://alequizao.com/remoto/  
+- **Um só mouse e teclado para vários PCs Windows**: o ponteiro atravessa a borda da tela de um PC para o outro e o teclado vai junto  
+- **Acesso remoto à tela** de outro PC, **copiar e colar** textos e imagens entre PCs e **pasta espelhada** para enviar arquivos de qualquer tipo (apagar vai para a Lixeira do outro lado)  
+- Funciona na mesma rede e **pela internet, sem abrir portas**, tudo **criptografado com o código do grupo**; atualiza sozinho — Python, Windows 10/11 (código aberto, MIT)  
+
+[![ACESSO REMOTO GRÁTIS — um mouse para vários PCs, controle remoto, copiar/colar e envio de arquivos entre PCs Windows, desenvolvido por Alex Junior (alequizao)](img/acesso-remoto.png)](https://github.com/alequizao/ACESSO-REMOTO-GRATIS)
+
+---
+
 ### 📲 ZapZap — Painel de WhatsApp do Alequizão  
 https://github.com/alequizao/zapzap · [manual](https://github.com/alequizao/zapzap/blob/main/docs/MANUAL.md) · demo em produção: https://alequizao.com/zapzap/  
 - **Várias conexões de WhatsApp** (Evolution API v2) num painel feito para o celular: conversas completas, "digitando…", respostas rápidas, etiquetas, notas e **"me lembre de responder"**  
